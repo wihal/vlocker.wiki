@@ -1,6 +1,7 @@
-Is the executable file a virus? short answer **no**.
+Is the program a virus? No. 
 
-When engaging in discussions about instalocking, it's essential to exercise prudence when confronted with claims that your instalocking tools or scripts could potentially generate false positive alerts within antivirus software. In these situations, it's highly advisable to thoroughly assess the veracity of such claims and ensure responsible usage of the software in question. If uncertainties persist, a recommended approach is to duplicate the code and perform the compilation process independently, thereby granting you greater control and oversight of the entire process while mitigating potential security concerns.
+The tool may trigger a false antivirus warning. If you are sure, duplicate the code and compile it yourself to have more control and reduce security concerns. Make sure you downloaded the script from the [correct location](https://github.com/wihal/vlocker/releases) and not from any other source!!!
+
 
 ***
 
